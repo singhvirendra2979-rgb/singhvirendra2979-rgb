@@ -28,17 +28,8 @@ mindset: Learn. Build. Iterate.
 |[Mukti Community](https://github.com/singhvirendra2979-rgb/MuktiCommunity.github.io)|Open-source student community website|HTML · Jekyll|
 |<sub>These are public forks; see each repository for upstream credits and project history.</sub>|||
 
-## 
+## `04 > git log --activity`
 
-## \## `04 > git log --activity`
-
-## 
-
-## <div align="center">
-
-## &#x20; <img src="https://raw.githubusercontent.com/singhvirendra2979-rgb/singhvirendra2979-rgb/activity-graph/activity-graph.svg" width="100%" alt="GitHub Activity Graph" />
-
-## </div>
-
-
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/singhvirendra2979-rgb/singhvirendra2979-rgb/activity-graph/activity-graph.svg" width="100%" alt="GitHub Activity Graph" />
+</div>
