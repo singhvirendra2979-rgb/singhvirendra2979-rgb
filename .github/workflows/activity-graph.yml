@@ -1,8 +1,9 @@
+
 name: Update Activity Graph
 
 on:
   schedule:
-    - cron: '0 */12 * * *'
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,15 +12,18 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v6
+
       - name: Generate activity graph
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: ${{ github.repository_owner }}
-          options: 'bg_color=0D1117&color=58A6FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true'
+          options: "bg_color=0D1117&color=58A6FF&line=38BDF8&point=FFFFFF&area=true&hide_border=true"
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Publish graph
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
